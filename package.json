@@ -24,7 +24,7 @@
     "rimraf": "^5.0.7"
   },
   "overrides": {
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "glob-parent": "^5.1.2",
     "minimist": "^1.2.6",
     "trim": "^1.0.1"
