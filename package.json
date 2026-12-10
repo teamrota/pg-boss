@@ -21,7 +21,7 @@
     "uuid": "^14.0.2"
   },
   "devDependencies": {
-    "rimraf": "^5.0.7"
+    "rimraf": "^6.1.4"
   },
   "overrides": {
     "cross-spawn": "^7.0.6",
